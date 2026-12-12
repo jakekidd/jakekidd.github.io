@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 354" width="900" height="354" role="img" aria-label="One learning curve drawn three times, for three places on the spectrum from closed to open, with quality on each vertical axis. Addition, at the closed end: the curve rises and runs into a hatched line marked 100 percent, a hard ceiling. Chess, toward the closed end: the curve crosses a dashed line marked the best human and keeps rising, more slowly, toward a far dashed line marked perfect play, a theoretical hard ceiling it does not reach. A novel, toward the open end, with no correct answer: three dashed lines at different heights mark the best human work, a soft ceiling, and the curve climbs close under them without reaching them.">
+<title>One learning curve drawn three times, for three places on the spectrum from closed to open, with quality on each vertical axis. Addition, at the closed end: the curve rises and runs into a hatched line marked 100 percent, a hard ceiling. Chess, toward the closed end: the curve crosses a dashed line marked the best human and keeps rising, more slowly, toward a far dashed line marked perfect play, a theoretical hard ceiling it does not reach. A novel, toward the open end, with no correct answer: three dashed lines at different heights mark the best human work, a soft ceiling, and the curve climbs close under them without reaching them.</title>
+<style>
+  :root { --ink:#1c1b19; --muted:#6b675f; --rule:#e4e0d8; --paper:#fcfcfb; --water:#2a78d6; --warm:#d9602a; --tint:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8e5df; --muted:#9a968e; --rule:#2b2b33; --paper:#161615; --water:#4a90e2; --warm:#e8743f; --tint:#1d2733; } }
+  .t { font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif; fill: var(--ink); }
+  .s { font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif; fill: var(--muted); }
+  .ink { stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .muted { stroke: var(--muted); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .rule { stroke: var(--rule); fill: none; stroke-width: 1; }
+  .water { stroke: var(--water); fill: none; stroke-width: 2.2; stroke-linecap: round; }
+  .warm { stroke: var(--warm); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .dash { stroke-dasharray: 4 5; }
+  .fill-tint { fill: var(--tint); }
+  .fill-rule { fill: var(--rule); }
+  .fill-paper { fill: var(--paper); }
+</style>
+<defs>
+  <linearGradient id="c3w-bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--water)"/><stop offset="1" style="stop-color:var(--warm)"/></linearGradient>
+</defs>
+<text x="56" y="45.599999999999994" class="t" font-size="16.2" text-anchor="start" font-style="italic">addition</text>
+<text x="56" y="63.96" class="s" font-size="11.9" text-anchor="start">small and finite · a machine can grade it</text>
+<line x1="56" y1="246" x2="296" y2="246" class="rule"/>
+<line x1="56" y1="78" x2="56" y2="246" class="rule"/>
+<text x="47" y="82" class="s" font-size="11.9" text-anchor="end" transform="rotate(-90 47 82)">quality</text>
+<text x="296" y="263.28" class="s" font-size="11.9" text-anchor="end">practice</text>
+<line x1="60" y1="112" x2="66" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="71" y1="112" x2="77" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="82" y1="112" x2="88" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="93" y1="112" x2="99" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="104" y1="112" x2="110" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="115" y1="112" x2="121" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="126" y1="112" x2="132" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="137" y1="112" x2="143" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="148" y1="112" x2="154" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="159" y1="112" x2="165" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="170" y1="112" x2="176" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="181" y1="112" x2="187" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="192" y1="112" x2="198" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="203" y1="112" x2="209" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="214" y1="112" x2="220" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="225" y1="112" x2="231" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="236" y1="112" x2="242" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="247" y1="112" x2="253" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="258" y1="112" x2="264" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="269" y1="112" x2="275" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="280" y1="112" x2="286" y2="106" class="muted" style="stroke-width:1"/>
+<line x1="56" y1="112" x2="296" y2="112" class="ink"/>
+<text x="296" y="100" class="s" font-size="12.4" text-anchor="end">a hard ceiling: every sum right</text>
+<text x="62" y="126" class="s" font-size="11.3" text-anchor="start">100%</text>
+<path d="M59.0,243.3 L60.7,243.2 L62.4,243.1 L64.1,243.1 L65.8,243.0 L67.5,242.9 L69.2,242.8 L70.8,242.6 L72.5,242.5 L74.2,242.4 L75.9,242.2 L77.6,242.0 L79.3,241.8 L81.0,241.6 L82.7,241.4 L84.4,241.2 L86.1,240.9 L87.8,240.6 L89.5,240.3 L91.2,239.9 L92.9,239.6 L94.5,239.1 L96.2,238.7 L97.9,238.2 L99.6,237.7 L101.3,237.1 L103.0,236.4 L104.7,235.7 L106.4,235.0 L108.1,234.2 L109.8,233.3 L111.5,232.4 L113.2,231.3 L114.9,230.2 L116.6,229.1 L118.3,227.8 L119.9,226.4 L121.6,225.0 L123.3,223.4 L125.0,221.7 L126.7,220.0 L128.4,218.1 L130.1,216.1 L131.8,214.0 L133.5,211.8 L135.2,209.5 L136.9,207.1 L138.6,204.6 L140.3,202.0 L141.9,199.3 L143.6,196.6 L145.3,193.7 L147.0,190.9 L148.7,187.9 L150.4,184.9 L152.1,181.9 L153.8,178.9 L155.5,175.9 L157.2,172.9 L158.9,169.9 L160.6,166.9 L162.3,164.1 L164.0,161.2 L165.7,158.5 L167.3,155.8 L169.0,153.2 L170.7,150.7 L172.4,148.3 L174.1,146.0 L175.8,143.8 L177.5,141.7 L179.2,139.7 L180.9,137.8 L182.6,136.1 L184.3,134.4 L186.0,132.8 L187.7,131.4 L189.4,130.0 L191.0,128.7 L192.7,127.6 L194.4,126.5 L196.1,125.4 L197.8,124.5 L199.5,123.6 L201.2,122.8 L202.9,122.1 L204.6,121.4 L206.3,120.7 L208.0,120.1 L209.7,119.6 L211.4,119.1 L213.1,118.7 L214.7,118.2 L216.4,117.9 L218.1,117.5 L219.8,117.2 L221.5,116.9 L223.2,116.6 L224.9,116.4 L226.6,116.2 L228.3,116.0 L230.0,115.8 L231.7,115.6 L233.4,115.4 L235.1,115.3 L236.8,115.2 L238.4,115.0 L240.1,114.9 L241.8,114.8 L243.5,114.7 L245.2,114.7 L246.9,114.6 L248.6,114.5 L250.3,114.5 L252.0,114.4 L253.7,114.3 L255.4,114.3 L257.1,114.2 L258.8,114.2 L260.4,114.2 L262.1,114.1 L263.8,114.1 L265.5,114.1 L267.2,114.1 L268.9,114.0 L270.6,114.0 L272.3,114.0 L274.0,114.0 L275.7,114.0 L277.4,113.9 L279.1,113.9 L280.8,113.9 L282.5,113.9 L284.1,113.9 L285.8,113.9 L287.5,113.9 L289.2,113.9 L290.9,113.9 L292.6,113.9 L294.3,113.9 L296.0,113.9" class="water"/>
+<text x="334" y="45.599999999999994" class="t" font-size="16.2" text-anchor="start" font-style="italic">chess</text>
+<text x="334" y="63.96" class="s" font-size="11.9" text-anchor="start">vast but finite · a machine can grade it</text>
+<line x1="334" y1="246" x2="574" y2="246" class="rule"/>
+<line x1="334" y1="78" x2="334" y2="246" class="rule"/>
+<text x="325" y="82" class="s" font-size="11.9" text-anchor="end" transform="rotate(-90 325 82)">quality</text>
+<text x="574" y="263.28" class="s" font-size="11.9" text-anchor="end">practice</text>
+<line x1="334" y1="100" x2="574" y2="100" class="muted dash" style="stroke-width:1"/>
+<text x="574" y="93" class="s" font-size="12.4" text-anchor="end">theoretical hard ceiling: perfect play</text>
+<line x1="334" y1="165.36" x2="574" y2="165.36" class="muted dash"/>
+<text x="340" y="158.36" class="s" font-size="12.4" text-anchor="start">the best human</text>
+<path d="M337.0,244.0 L338.5,244.0 L340.0,244.0 L341.4,243.9 L342.9,243.8 L344.4,243.7 L345.9,243.5 L347.4,243.2 L348.9,243.0 L350.3,242.6 L351.8,242.2 L353.3,241.8 L354.8,241.3 L356.3,240.7 L357.7,240.1 L359.2,239.4 L360.7,238.7 L362.2,237.9 L363.7,237.0 L365.1,236.1 L366.6,235.1 L368.1,234.1 L369.6,233.0 L371.1,231.9 L372.6,230.7 L374.0,229.5 L375.5,228.2 L377.0,226.9 L378.5,225.6 L380.0,224.2 L381.4,222.8 L382.9,221.3 L384.4,219.9 L385.9,218.4 L387.4,216.8 L388.8,215.3 L390.3,213.7 L391.8,212.1 L393.3,210.5 L394.8,208.9 L396.3,207.3 L397.7,205.7 L399.2,204.1 L400.7,202.5 L402.2,200.9 L403.7,199.3 L405.1,197.7 L406.6,196.1 L408.1,194.5 L409.6,192.9 L411.1,191.4 L412.5,189.8 L414.0,188.3 L415.5,186.8 L417.0,185.3 L418.5,183.8 L419.9,182.3 L421.4,180.9 L422.9,179.5 L424.4,178.1 L425.9,176.7 L427.4,175.3 L428.8,174.0 L430.3,172.7 L431.8,171.4 L433.3,170.1 L434.8,168.9 L436.2,167.7 L437.7,166.5 L439.2,165.3 L440.7,164.1 L442.2,163.0 L443.6,161.9 L445.1,160.8 L446.6,159.8 L448.1,158.7 L449.6,157.7 L451.1,156.7 L452.5,155.7 L454.0,154.8 L455.5,153.9 L457.0,152.9 L458.5,152.1 L459.9,151.2 L461.4,150.3 L462.9,149.5 L464.4,148.7 L465.9,147.9 L467.4,147.1 L468.8,146.3 L470.3,145.6 L471.8,144.9 L473.3,144.2 L474.8,143.5 L476.2,142.8 L477.7,142.1 L479.2,141.5 L480.7,140.8 L482.2,140.2 L483.6,139.6 L485.1,139.0 L486.6,138.4 L488.1,137.9 L489.6,137.3 L491.1,136.8 L492.5,136.2 L494.0,135.7 L495.5,135.2 L497.0,134.7 L498.5,134.2 L499.9,133.8 L501.4,133.3 L502.9,132.9 L504.4,132.4 L505.9,132.0 L507.3,131.6 L508.8,131.1 L510.3,130.7 L511.8,130.3 L513.3,130.0 L514.8,129.6 L516.2,129.2 L517.7,128.8 L519.2,128.5 L520.7,128.1 L522.2,127.8 L523.6,127.5 L525.1,127.1 L526.6,126.8 L528.1,126.5 L529.6,126.2 L531.0,125.9 L532.5,125.6 L534.0,125.3 L535.5,125.1 L537.0,124.8 L538.5,124.5 L539.9,124.2 L541.4,124.0 L542.9,123.7 L544.4,123.5 L545.9,123.2 L547.3,123.0 L548.8,122.8 L550.3,122.5 L551.8,122.3 L553.3,122.1 L554.7,121.9 L556.2,121.7 L557.7,121.5 L559.2,121.3 L560.7,121.1 L562.1,120.9 L563.6,120.7 L565.1,120.5 L566.6,120.3 L568.1,120.1 L569.6,119.9 L571.0,119.8 L572.5,119.6 L574.0,119.4" class="water"/>
+<text x="612" y="45.599999999999994" class="t" font-size="16.2" text-anchor="start" font-style="italic">a novel</text>
+<text x="612" y="63.96" class="s" font-size="11.9" text-anchor="start">no correct answer · a human has to judge it</text>
+<line x1="612" y1="246" x2="852" y2="246" class="rule"/>
+<line x1="612" y1="78" x2="612" y2="246" class="rule"/>
+<text x="603" y="82" class="s" font-size="11.9" text-anchor="end" transform="rotate(-90 603 82)">quality</text>
+<text x="852" y="263.28" class="s" font-size="11.9" text-anchor="end">practice</text>
+<line x1="612" y1="102" x2="852" y2="102" class="muted dash" style="opacity:0.55;stroke-width:1"/>
+<line x1="612" y1="111" x2="852" y2="111" class="muted dash" style="opacity:0.95;stroke-width:1"/>
+<line x1="612" y1="123" x2="852" y2="123" class="muted dash" style="opacity:0.7;stroke-width:1"/>
+<text x="852" y="94" class="s" font-size="12.4" text-anchor="end">a soft ceiling: the best human work</text>
+<path d="M615.0,244.0 L616.5,244.0 L618.0,244.0 L619.4,243.9 L620.9,243.9 L622.4,243.8 L623.9,243.7 L625.4,243.6 L626.9,243.4 L628.3,243.2 L629.8,243.0 L631.3,242.7 L632.8,242.4 L634.3,242.0 L635.7,241.6 L637.2,241.2 L638.7,240.7 L640.2,240.2 L641.7,239.6 L643.1,239.0 L644.6,238.4 L646.1,237.7 L647.6,237.0 L649.1,236.2 L650.5,235.4 L652.0,234.5 L653.5,233.6 L655.0,232.7 L656.5,231.7 L658.0,230.7 L659.4,229.7 L660.9,228.6 L662.4,227.5 L663.9,226.4 L665.4,225.2 L666.8,224.0 L668.3,222.8 L669.8,221.6 L671.3,220.4 L672.8,219.1 L674.3,217.8 L675.7,216.5 L677.2,215.2 L678.7,213.9 L680.2,212.6 L681.7,211.2 L683.1,209.9 L684.6,208.6 L686.1,207.2 L687.6,205.9 L689.1,204.6 L690.5,203.2 L692.0,201.9 L693.5,200.6 L695.0,199.3 L696.5,198.0 L698.0,196.7 L699.4,195.4 L700.9,194.1 L702.4,192.8 L703.9,191.6 L705.4,190.3 L706.8,189.1 L708.3,187.9 L709.8,186.7 L711.3,185.5 L712.8,184.4 L714.2,183.2 L715.7,182.1 L717.2,181.0 L718.7,179.9 L720.2,178.8 L721.6,177.8 L723.1,176.7 L724.6,175.7 L726.1,174.7 L727.6,173.7 L729.1,172.7 L730.5,171.8 L732.0,170.8 L733.5,169.9 L735.0,169.0 L736.5,168.1 L737.9,167.3 L739.4,166.4 L740.9,165.6 L742.4,164.8 L743.9,164.0 L745.4,163.2 L746.8,162.4 L748.3,161.7 L749.8,160.9 L751.3,160.2 L752.8,159.5 L754.2,158.8 L755.7,158.1 L757.2,157.5 L758.7,156.8 L760.2,156.2 L761.6,155.6 L763.1,155.0 L764.6,154.4 L766.1,153.8 L767.6,153.2 L769.0,152.7 L770.5,152.1 L772.0,151.6 L773.5,151.1 L775.0,150.5 L776.5,150.0 L777.9,149.6 L779.4,149.1 L780.9,148.6 L782.4,148.1 L783.9,147.7 L785.3,147.3 L786.8,146.8 L788.3,146.4 L789.8,146.0 L791.3,145.6 L792.8,145.2 L794.2,144.8 L795.7,144.4 L797.2,144.1 L798.7,143.7 L800.2,143.3 L801.6,143.0 L803.1,142.6 L804.6,142.3 L806.1,142.0 L807.6,141.7 L809.0,141.3 L810.5,141.0 L812.0,140.7 L813.5,140.4 L815.0,140.2 L816.5,139.9 L817.9,139.6 L819.4,139.3 L820.9,139.1 L822.4,138.8 L823.9,138.5 L825.3,138.3 L826.8,138.0 L828.3,137.8 L829.8,137.6 L831.3,137.3 L832.7,137.1 L834.2,136.9 L835.7,136.7 L837.2,136.4 L838.7,136.2 L840.1,136.0 L841.6,135.8 L843.1,135.6 L844.6,135.4 L846.1,135.2 L847.6,135.1 L849.0,134.9 L850.5,134.7 L852.0,134.5" class="water"/>
+<rect x="56" y="308" width="796" height="10" rx="3" fill="url(#c3w-bar)"/>
+<line x1="176.0" y1="272" x2="71.9" y2="304" class="muted" style="stroke-width:1"/>
+<circle cx="71.9" cy="313" r="3.4" class="ink fill-paper"/>
+<line x1="454.0" y1="272" x2="222.4" y2="304" class="muted" style="stroke-width:1"/>
+<circle cx="222.4" cy="313" r="3.4" class="ink fill-paper"/>
+<line x1="732.0" y1="272" x2="700.1" y2="304" class="muted" style="stroke-width:1"/>
+<circle cx="700.1" cy="313" r="3.4" class="ink fill-paper"/>
+<text x="56" y="337" class="t" font-size="13" text-anchor="start">closed</text>
+<text x="852" y="337" class="t" font-size="13" text-anchor="end">open</text>
+</svg>

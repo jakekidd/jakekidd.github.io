@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424" role="img" aria-label="The spectrum: closed tasks to open tasks">
+<title>The spectrum: closed tasks to open tasks</title>
+<style>
+  :root { --ink:#1c1b19; --muted:#6b675f; --rule:#e4e0d8; --paper:#fcfcfb; --water:#2a78d6; --warm:#d9602a; --tint:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8e5df; --muted:#9a968e; --rule:#2b2b33; --paper:#161615; --water:#4a90e2; --warm:#e8743f; --tint:#1d2733; } }
+  .t { font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif; fill: var(--ink); }
+  .s { font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif; fill: var(--muted); }
+  .ink { stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .muted { stroke: var(--muted); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .rule { stroke: var(--rule); fill: none; stroke-width: 1; }
+  .water { stroke: var(--water); fill: none; stroke-width: 2.2; stroke-linecap: round; }
+  .warm { stroke: var(--warm); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .dash { stroke-dasharray: 4 5; }
+  .fill-tint { fill: var(--tint); }
+  .fill-rule { fill: var(--rule); }
+  .fill-paper { fill: var(--paper); }
+</style>
+<defs>
+  <linearGradient id="spectrum-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--water)"/><stop offset="1" style="stop-color:var(--warm)"/></linearGradient>
+  <filter id="spectrum-grain" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="noise"/>
+    <feColorMatrix in="noise" type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 0 1" result="gray"/>
+    <feComponentTransfer in="gray" result="dust"><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+    <feComposite in="dust" in2="SourceAlpha" operator="in" result="clipped"/>
+    <feBlend in="clipped" in2="SourceGraphic" mode="overlay"/>
+  </filter>
+</defs>
+<rect x="114" y="34" width="652" height="117" rx="3" fill="url(#spectrum-grad)" filter="url(#spectrum-grain)"/>
+<text x="114" y="24" class="s" style="fill:var(--ink)" font-size="14.5" text-anchor="start" font-weight="600">machine evaluated</text>
+<text x="126" y="58" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="start" font-weight="500">the rules are given</text>
+<text x="126" y="77" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="start" font-weight="500">one right answer</text>
+<text x="126" y="96" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="start" font-weight="500">solving</text>
+<text x="126" y="115" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="start" font-weight="500">quality is a score</text>
+<text x="126" y="134" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="start" font-weight="500">machines may surpass us</text>
+<text x="766" y="24" class="s" style="fill:var(--ink)" font-size="14.5" text-anchor="end" font-weight="600">human evaluated</text>
+<text x="754" y="58" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="end" font-weight="500">few rules, or none</text>
+<text x="754" y="77" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="end" font-weight="500">no correct answer</text>
+<text x="754" y="96" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="end" font-weight="500">originating</text>
+<text x="754" y="115" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="end" font-weight="500">quality is a judgment</text>
+<text x="754" y="134" class="s" style="fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.28);stroke-width:2.2px;stroke-linejoin:round" font-size="13" text-anchor="end" font-weight="500">machines can only approach human ability</text>
+<text x="105" y="98.5" class="t" font-size="18" text-anchor="end" font-weight="600">closed</text>
+<text x="775" y="98.5" class="t" font-size="18" text-anchor="start" font-weight="600">open</text>
+<line x1="127.0" y1="146" x2="127.0" y2="155" class="ink"/>
+<path d="M127.0,155 L127.0,167.5 L123.5,167.5" class="rule" style="stroke-width:1"/>
+<text x="121.0" y="172" class="t" font-size="14" text-anchor="end">arithmetic</text>
+<line x1="148.6" y1="146" x2="148.6" y2="155" class="ink"/>
+<path d="M148.6,155 L148.6,184.5 L145.1,184.5" class="rule" style="stroke-width:1"/>
+<text x="142.6" y="189" class="t" font-size="14" text-anchor="end">opening a door</text>
+<line x1="170.1" y1="146" x2="170.1" y2="155" class="ink"/>
+<path d="M170.1,155 L170.1,201.5 L166.6,201.5" class="rule" style="stroke-width:1"/>
+<text x="164.1" y="206" class="t" font-size="14" text-anchor="end">assembling a Lego set</text>
+<line x1="191.6" y1="146" x2="191.6" y2="155" class="ink"/>
+<path d="M191.6,155 L191.6,218.5 L188.1,218.5" class="rule" style="stroke-width:1"/>
+<text x="185.6" y="223" class="t" font-size="14" text-anchor="end">tic-tac-toe</text>
+<line x1="211.1" y1="146" x2="211.1" y2="155" class="ink"/>
+<path d="M211.1,155 L211.1,235.5 L207.6,235.5" class="rule" style="stroke-width:1"/>
+<text x="205.1" y="240" class="t" font-size="14" text-anchor="end">a sudoku</text>
+<line x1="230.7" y1="146" x2="230.7" y2="155" class="ink"/>
+<path d="M230.7,155 L230.7,252.5 L227.2,252.5" class="rule" style="stroke-width:1"/>
+<text x="224.7" y="257" class="t" font-size="14" text-anchor="end">checkers</text>
+<line x1="250.3" y1="146" x2="250.3" y2="155" class="ink"/>
+<path d="M250.3,155 L250.3,269.5 L246.8,269.5" class="rule" style="stroke-width:1"/>
+<text x="244.3" y="274" class="t" font-size="14" text-anchor="end">chess</text>
+<line x1="269.8" y1="146" x2="269.8" y2="155" class="ink"/>
+<path d="M269.8,155 L269.8,286.5 L266.3,286.5" class="rule" style="stroke-width:1"/>
+<text x="263.8" y="291" class="t" font-size="14" text-anchor="end">a formal proof</text>
+<line x1="289.4" y1="146" x2="289.4" y2="155" class="ink"/>
+<path d="M289.4,155 L289.4,303.5 L285.9,303.5" class="rule" style="stroke-width:1"/>
+<text x="283.4" y="308" class="t" font-size="14" text-anchor="end">sequencing a genome</text>
+<line x1="308.9" y1="146" x2="308.9" y2="155" class="ink"/>
+<path d="M308.9,155 L308.9,320.5 L305.4,320.5" class="rule" style="stroke-width:1"/>
+<text x="302.9" y="325" class="t" font-size="14" text-anchor="end">folding a protein</text>
+<line x1="328.5" y1="146" x2="328.5" y2="155" class="ink"/>
+<path d="M328.5,155 L328.5,337.5 L325.0,337.5" class="rule" style="stroke-width:1"/>
+<text x="322.5" y="342" class="t" font-size="14" text-anchor="end">a weather forecast</text>
+<line x1="358.5" y1="146" x2="358.5" y2="155" class="ink"/>
+<path d="M358.5,155 L358.5,354.5 L355.0,354.5" class="rule" style="stroke-width:1"/>
+<text x="352.5" y="359" class="t" font-size="14" text-anchor="end">coding</text>
+<line x1="391.1" y1="146" x2="391.1" y2="155" class="ink"/>
+<path d="M391.1,155 L391.1,371.5 L387.6,371.5" class="rule" style="stroke-width:1"/>
+<text x="385.1" y="376" class="t" font-size="14" text-anchor="end">a diagnosis</text>
+<line x1="427.0" y1="146" x2="427.0" y2="155" class="ink"/>
+<path d="M427.0,155 L427.0,388.5 L423.5,388.5" class="rule" style="stroke-width:1"/>
+<text x="421.0" y="393" class="t" font-size="14" text-anchor="end">knitting or crochet</text>
+<line x1="453.0" y1="146" x2="453.0" y2="155" class="ink"/>
+<path d="M453.0,155 L453.0,405.5 L449.5,405.5" class="rule" style="stroke-width:1"/>
+<text x="447.0" y="410" class="t" font-size="14" text-anchor="end">blacksmithing</text>
+<line x1="482.4" y1="146" x2="482.4" y2="155" class="ink"/>
+<path d="M482.4,155 L482.4,405.5 L485.9,405.5" class="rule" style="stroke-width:1"/>
+<text x="488.4" y="410" class="t" font-size="14" text-anchor="start">designing an experiment</text>
+<line x1="505.2" y1="146" x2="505.2" y2="155" class="ink"/>
+<path d="M505.2,155 L505.2,388.5 L508.7,388.5" class="rule" style="stroke-width:1"/>
+<text x="511.2" y="393" class="t" font-size="14" text-anchor="start">a legal brief</text>
+<line x1="524.8" y1="146" x2="524.8" y2="155" class="ink"/>
+<path d="M524.8,155 L524.8,371.5 L528.3,371.5" class="rule" style="stroke-width:1"/>
+<text x="530.8" y="376" class="t" font-size="14" text-anchor="start">a translation</text>
+<line x1="544.3" y1="146" x2="544.3" y2="155" class="ink"/>
+<path d="M544.3,155 L544.3,354.5 L547.8,354.5" class="rule" style="stroke-width:1"/>
+<text x="550.3" y="359" class="t" font-size="14" text-anchor="start">designing a Lego set</text>
+<line x1="563.9" y1="146" x2="563.9" y2="155" class="ink"/>
+<path d="M563.9,155 L563.9,337.5 L567.4,337.5" class="rule" style="stroke-width:1"/>
+<text x="569.9" y="342" class="t" font-size="14" text-anchor="start">inventing a game</text>
+<line x1="583.3" y1="146" x2="583.3" y2="155" class="ink"/>
+<path d="M583.3,155 L583.3,320.5 L586.8,320.5" class="rule" style="stroke-width:1"/>
+<text x="589.3" y="325" class="t" font-size="14" text-anchor="start">a haiku</text>
+<line x1="602.7" y1="146" x2="602.7" y2="155" class="ink"/>
+<path d="M602.7,155 L602.7,303.5 L606.2,303.5" class="rule" style="stroke-width:1"/>
+<text x="608.7" y="308" class="t" font-size="14" text-anchor="start">an essay</text>
+<line x1="622.2" y1="146" x2="622.2" y2="155" class="ink"/>
+<path d="M622.2,155 L622.2,286.5 L625.7,286.5" class="rule" style="stroke-width:1"/>
+<text x="628.2" y="291" class="t" font-size="14" text-anchor="start">a stageplay</text>
+<line x1="641.6" y1="146" x2="641.6" y2="155" class="ink"/>
+<path d="M641.6,155 L641.6,269.5 L645.1,269.5" class="rule" style="stroke-width:1"/>
+<text x="647.6" y="274" class="t" font-size="14" text-anchor="start">a novel</text>
+<line x1="661.0" y1="146" x2="661.0" y2="155" class="ink"/>
+<path d="M661.0,155 L661.0,252.5 L664.5,252.5" class="rule" style="stroke-width:1"/>
+<text x="667.0" y="257" class="t" font-size="14" text-anchor="start">a painting</text>
+<line x1="680.5" y1="146" x2="680.5" y2="155" class="ink"/>
+<path d="M680.5,155 L680.5,235.5 L684.0,235.5" class="rule" style="stroke-width:1"/>
+<text x="686.5" y="240" class="t" font-size="14" text-anchor="start">a eulogy</text>
+<line x1="699.9" y1="146" x2="699.9" y2="155" class="ink"/>
+<path d="M699.9,155 L699.9,218.5 L703.4,218.5" class="rule" style="stroke-width:1"/>
+<text x="705.9" y="223" class="t" font-size="14" text-anchor="start">being a good friend</text>
+<line x1="719.3" y1="146" x2="719.3" y2="155" class="ink"/>
+<path d="M719.3,155 L719.3,201.5 L722.8,201.5" class="rule" style="stroke-width:1"/>
+<text x="725.3" y="206" class="t" font-size="14" text-anchor="start">philosophy</text>
+<line x1="738.7" y1="146" x2="738.7" y2="155" class="ink"/>
+<path d="M738.7,155 L738.7,184.5 L742.2,184.5" class="rule" style="stroke-width:1"/>
+<text x="744.7" y="189" class="t" font-size="14" text-anchor="start">inventing a new form</text>
+<line x1="758.2" y1="146" x2="758.2" y2="155" class="ink"/>
+<path d="M758.2,155 L758.2,167.5 L761.7,167.5" class="rule" style="stroke-width:1"/>
+<text x="764.2" y="172" class="t" font-size="14" text-anchor="start">raising a child</text>
+</svg>

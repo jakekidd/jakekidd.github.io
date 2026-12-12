@@ -1,0 +1,28 @@
+/* Makes /rss.xml readable when someone opens it in a browser. Feed readers ignore it.
+
+   Problem: this used to be an XSLT stylesheet (styles.xsl) that turned the feed
+   into an HTML page. Browsers are removing XSLT (Chrome turns it off in 158,
+   Nov 2026), so the feed showed a red warning banner and then stopped rendering.
+   Fix: plain CSS applied straight to the feed's XML, which browsers are keeping.
+   The cost is links: in an XML document nothing is clickable, so the item titles
+   are text here. Readers who click RSS in the site header land on /rss
+   (src/pages/rss.astro), a normal page; this only covers a direct visit.
+
+   @astrojs/rss writes the <?xml-stylesheet?> line with no type for a .css file,
+   and the browser has to read a missing type as text/css. Checked in Chromium
+   (Dec 11, 2026); Firefox and Safari not checked. */
+:root { color-scheme: light dark; }
+rss { display: block; max-width: 66ch; margin: 3rem auto; padding: 0 16px; font: 18px/1.55 Georgia, 'Times New Roman', serif; }
+
+/* Elements in an unstyled XML document show their text inline, so everything
+   not chosen below is hidden: the channel's link, description and build date,
+   and each item's link and guid. */
+channel > *, item > * { display: none; }
+
+channel > title { display: block; font-size: 2em; font-weight: 500; margin: 0 0 .25rem; }
+channel > title::after { content: "This is the RSS feed. Paste this page's address into a feed reader to subscribe."; display: block; color: #777; font: 14px/1.4 system-ui, sans-serif; margin: .6rem 0 2rem; }
+
+channel > item { display: flex; flex-direction: column; margin: 1.4rem 0; }
+item > title { display: block; font-size: 1.15rem; }
+item > pubDate { display: block; order: 1; color: #777; font: 13px system-ui, sans-serif; }
+item > description { display: block; order: 2; margin-top: .5rem; }

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" width="760" height="326" role="img" aria-label="One artificial neuron as a function: three numbers in, each multiplied by its own dial, added with an offset, bent at zero, one number out; then a layer of four such units reading five numbers through twenty dials">
+<title>One artificial neuron as a function: three numbers in, each multiplied by its own dial, added with an offset, bent at zero, one number out; then a layer of four such units reading five numbers through twenty dials</title>
+<style>
+  :root { --ink:#1c1b19; --muted:#6b675f; --rule:#e4e0d8; --paper:#fcfcfb; --water:#2a78d6; --warm:#d9602a; --tint:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8e5df; --muted:#9a968e; --rule:#2b2b33; --paper:#161615; --water:#4a90e2; --warm:#e8743f; --tint:#1d2733; } }
+  .t { font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif; fill: var(--ink); }
+  .s { font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif; fill: var(--muted); }
+  .ink { stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .muted { stroke: var(--muted); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .rule { stroke: var(--rule); fill: none; stroke-width: 1; }
+  .water { stroke: var(--water); fill: none; stroke-width: 2.2; stroke-linecap: round; }
+  .warm { stroke: var(--warm); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .dash { stroke-dasharray: 4 5; }
+  .fill-tint { fill: var(--tint); }
+  .fill-rule { fill: var(--rule); }
+  .fill-paper { fill: var(--paper); }
+  .m { font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: var(--ink); }
+  .mu { fill: var(--muted); }
+  .wa { fill: var(--warm); }
+</style>
+<text x="24" y="26" class="t" font-size="16" text-anchor="start" font-weight="500">One unit</text>
+<text x="24" y="52" class="s" font-size="13" text-anchor="start">numbers in</text>
+<text x="154" y="52" class="s" font-size="13" text-anchor="start">each through its own dial</text>
+<text x="80" y="83" class="m" font-size="14" text-anchor="end" font-weight="500">0.8</text>
+<line x1="88" y1="78" x2="224" y2="78" class="muted"/>
+<line x1="224" y1="78" x2="263.3" y2="106.6" class="muted"/>
+<circle cx="164" cy="78" r="8" class="ink fill-paper"/>
+<line x1="164" y1="78" x2="167.0" y2="72.8" class="ink"/>
+<text x="164" y="102" class="m mu" font-size="13" text-anchor="middle">×0.5</text>
+<text x="200" y="72" class="m mu" font-size="13" text-anchor="middle">0.40</text>
+<text x="80" y="128" class="m" font-size="14" text-anchor="end" font-weight="500">-0.3</text>
+<line x1="88" y1="123" x2="224" y2="123" class="muted"/>
+<line x1="224" y1="123" x2="258.0" y2="123.0" class="muted"/>
+<circle cx="164" cy="123" r="8" class="ink fill-paper"/>
+<line x1="164" y1="123" x2="158.5" y2="120.6" class="ink"/>
+<text x="164" y="147" class="m mu" font-size="13" text-anchor="middle">×-1.1</text>
+<text x="200" y="117" class="m mu" font-size="13" text-anchor="middle">0.33</text>
+<text x="80" y="173" class="m" font-size="14" text-anchor="end" font-weight="500">1.2</text>
+<line x1="88" y1="168" x2="224" y2="168" class="muted"/>
+<line x1="224" y1="168" x2="263.3" y2="139.4" class="muted"/>
+<circle cx="164" cy="168" r="8" class="ink fill-paper"/>
+<line x1="164" y1="168" x2="168.0" y2="163.5" class="ink"/>
+<text x="164" y="192" class="m mu" font-size="13" text-anchor="middle">×0.7</text>
+<text x="200" y="162" class="m mu" font-size="13" text-anchor="middle">0.84</text>
+<line x1="286" y1="185" x2="286" y2="153" class="muted"/><path d="M289.4,159.1 L286,153 L282.6,159.1" class="muted"/>
+<text x="294" y="181" class="m mu" font-size="13" text-anchor="start">+0.3</text>
+<circle cx="286" cy="123" r="28" class="ink fill-paper"/>
+<text x="286" y="120" class="t" font-size="13" text-anchor="middle">add</text>
+<path d="M275,138 L286,138 L296,128" class="ink"/>
+<line x1="314" y1="123" x2="358" y2="123" class="ink"/><path d="M351.9,126.4 L358,123 L351.9,119.6" class="ink"/>
+<text x="366" y="128" class="m" font-size="14" text-anchor="start" font-weight="500">1.87</text>
+<text x="322" y="113" class="s" font-size="13" text-anchor="start">one number out</text>
+<text x="24" y="220" class="s" font-size="13" text-anchor="start">add them up: 0.40 + 0.33 + 0.84 + 0.30 = 1.87,</text>
+<text x="24" y="238" class="s" font-size="13" text-anchor="start">then bend: anything below zero becomes zero.</text>
+<text x="440" y="26" class="t" font-size="16" text-anchor="start" font-weight="500">A layer: a row of units</text>
+<text x="440" y="52" class="s" font-size="13" text-anchor="start">numbers in</text>
+<text x="648" y="52" class="s" font-size="13" text-anchor="start">numbers out</text>
+<line x1="488" y1="78" x2="576.2" y2="92.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="78" x2="577.5" y2="122.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="78" x2="579.2" y2="154.0" class="muted" opacity="0.45"/>
+<line x1="488" y1="78" x2="580.9" y2="186.4" class="muted" opacity="0.45"/>
+<line x1="488" y1="112" x2="576.2" y2="97.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="112" x2="576.2" y2="126.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="112" x2="577.5" y2="156.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="112" x2="579.2" y2="188.0" class="muted" opacity="0.45"/>
+<line x1="488" y1="146" x2="577.5" y2="101.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="146" x2="576.2" y2="131.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="146" x2="576.2" y2="160.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="146" x2="577.5" y2="190.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="180" x2="579.2" y2="104.0" class="muted" opacity="0.45"/>
+<line x1="488" y1="180" x2="577.5" y2="135.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="180" x2="576.2" y2="165.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="180" x2="576.2" y2="194.7" class="muted" opacity="0.45"/>
+<line x1="488" y1="214" x2="580.9" y2="105.6" class="muted" opacity="0.45"/>
+<line x1="488" y1="214" x2="579.2" y2="138.0" class="muted" opacity="0.45"/>
+<line x1="488" y1="214" x2="577.5" y2="169.3" class="muted" opacity="0.45"/>
+<line x1="488" y1="214" x2="576.2" y2="199.3" class="muted" opacity="0.45"/>
+<text x="480" y="83" class="m" font-size="14" text-anchor="end" font-weight="500">0.8</text>
+<text x="480" y="117" class="m" font-size="14" text-anchor="end" font-weight="500">-0.3</text>
+<text x="480" y="151" class="m" font-size="14" text-anchor="end" font-weight="500">1.2</text>
+<text x="480" y="185" class="m" font-size="14" text-anchor="end" font-weight="500">0.1</text>
+<text x="480" y="219" class="m" font-size="14" text-anchor="end" font-weight="500">-0.6</text>
+<circle cx="590" cy="95" r="14" class="ink fill-paper"/>
+<path d="M584,99 L590,99 L596,93" class="ink"/>
+<line x1="604" y1="95" x2="640" y2="95" class="ink"/><path d="M633.9,98.4 L640,95 L633.9,91.6" class="ink"/>
+<text x="648" y="100" class="m" font-size="14" text-anchor="start" font-weight="500">1.9</text>
+<circle cx="590" cy="129" r="14" class="ink fill-paper"/>
+<path d="M584,133 L590,133 L596,127" class="ink"/>
+<line x1="604" y1="129" x2="640" y2="129" class="ink"/><path d="M633.9,132.4 L640,129 L633.9,125.6" class="ink"/>
+<text x="648" y="134" class="m" font-size="14" text-anchor="start" font-weight="500">0</text>
+<circle cx="590" cy="163" r="14" class="ink fill-paper"/>
+<path d="M584,167 L590,167 L596,161" class="ink"/>
+<line x1="604" y1="163" x2="640" y2="163" class="ink"/><path d="M633.9,166.4 L640,163 L633.9,159.6" class="ink"/>
+<text x="648" y="168" class="m" font-size="14" text-anchor="start" font-weight="500">0.4</text>
+<circle cx="590" cy="197" r="14" class="ink fill-paper"/>
+<path d="M584,201 L590,201 L596,195" class="ink"/>
+<line x1="604" y1="197" x2="640" y2="197" class="ink"/><path d="M633.9,200.4 L640,197 L633.9,193.6" class="ink"/>
+<text x="648" y="202" class="m" font-size="14" text-anchor="start" font-weight="500">2.3</text>
+<text x="440" y="248" class="s" font-size="13" text-anchor="start">every unit reads every number in, each</text>
+<text x="440" y="266" class="s" font-size="13" text-anchor="start">through a dial of its own: 5 × 4 = 20 dials here.</text>
+<text x="440" y="284" class="s" font-size="13" text-anchor="start">the 0 is a unit whose sum came out below zero.</text>
+<text x="24" y="314" class="s" font-size="13" text-anchor="start">Stack dozens of layers and set every dial by training: that is the whole model.</text>
+</svg>
