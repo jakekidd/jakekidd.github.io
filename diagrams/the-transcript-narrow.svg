@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 596" width="440" height="596" role="img" aria-label="A chat as the model reads it: on one side two chat bubbles, a question and the answer Lima; on the other the single document behind them, with a hidden system line, turn markers around each message, the one line the model wrote ending in a stop token, and a faint continuation showing a base model writing the next user turn itself">
+<title>A chat as the model reads it: on one side two chat bubbles, a question and the answer Lima; on the other the single document behind them, with a hidden system line, turn markers around each message, the one line the model wrote ending in a stop token, and a faint continuation showing a base model writing the next user turn itself</title>
+<style>
+  :root { --ink:#1c1b19; --muted:#6b675f; --rule:#e4e0d8; --paper:#fcfcfb; --water:#2a78d6; --warm:#d9602a; --tint:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8e5df; --muted:#9a968e; --rule:#2b2b33; --paper:#161615; --water:#4a90e2; --warm:#e8743f; --tint:#1d2733; } }
+  .t { font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif; fill: var(--ink); }
+  .s { font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif; fill: var(--muted); }
+  .ink { stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .muted { stroke: var(--muted); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .rule { stroke: var(--rule); fill: none; stroke-width: 1; }
+  .water { stroke: var(--water); fill: none; stroke-width: 2.2; stroke-linecap: round; }
+  .warm { stroke: var(--warm); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .dash { stroke-dasharray: 4 5; }
+  .fill-tint { fill: var(--tint); }
+  .fill-rule { fill: var(--rule); }
+  .fill-paper { fill: var(--paper); }
+  .m { font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: var(--ink); }
+  .mu { fill: var(--muted); }
+  .wa { fill: var(--warm); }
+</style>
+<text x="20" y="26" class="t" font-size="16" text-anchor="start" font-weight="500">What you see</text>
+<rect x="20" y="48" width="400" height="170" rx="8" class="rule"/>
+<rect x="212" y="64" width="196" height="30" rx="10" class="fill-tint" stroke="none"/>
+<text x="222" y="84" class="t" font-size="13" text-anchor="start">What's the capital of Peru?</text>
+<rect x="32" y="108" width="62" height="30" rx="10" class="rule fill-paper"/>
+<text x="42" y="128" class="t wa" font-size="13" text-anchor="start">Lima.</text>
+<rect x="32" y="174" width="376" height="32" rx="8" class="rule"/>
+<text x="44" y="195" class="s" font-size="13" text-anchor="start">Message</text>
+<text x="20" y="260" class="t" font-size="16" text-anchor="start" font-weight="500">What the model reads</text>
+<text x="20" y="302" class="m" font-size="13"><tspan class="mu">&lt;|im_start|&gt;system</tspan></text>
+<text x="20" y="326" class="m" font-size="13"><tspan class="mu">You are a helpful assistant.</tspan><tspan class="mu">&lt;|im_end|&gt;</tspan></text>
+<text x="20" y="350" class="m" font-size="13"><tspan class="mu">&lt;|im_start|&gt;user</tspan></text>
+<text x="20" y="374" class="m" font-size="13">What's the capital of Peru?<tspan class="mu">&lt;|im_end|&gt;</tspan></text>
+<text x="20" y="398" class="m" font-size="13"><tspan class="mu">&lt;|im_start|&gt;assistant</tspan></text>
+<text x="20" y="422" class="m" font-size="13"><tspan class="wa">Lima.</tspan><tspan class="wa">&lt;|im_end|&gt;</tspan></text>
+<line x1="20" y1="434" x2="316" y2="434" class="rule dash"/>
+<text x="20" y="464" class="m" font-size="13" opacity="0.55"><tspan class="mu">&lt;|im_start|&gt;user</tspan></text>
+<text x="20" y="488" class="m" font-size="13" opacity="0.55"><tspan class="mu">And Chile?</tspan><tspan class="mu">&lt;|im_end|&gt;</tspan></text>
+<text x="20" y="512" class="m" font-size="13" opacity="0.55"><tspan class="mu">&lt;|im_start|&gt;assistant</tspan></text>
+<text x="20" y="536" class="m" font-size="13" opacity="0.55"><tspan class="mu">Santiago.</tspan><tspan class="mu">&lt;|im_end|&gt;</tspan></text>
+<text x="420" y="302" class="s" font-size="13" text-anchor="end">hidden: the app wrote it</text>
+<text x="420" y="350" class="s" font-size="13" text-anchor="end">turn markers, one token each</text>
+<text x="420" y="398" class="s" font-size="13" text-anchor="end">from here the model guesses</text>
+<text x="420" y="422" class="s" font-size="13" text-anchor="end">its answer, then the stop token</text>
+<text x="420" y="488" class="s" font-size="13" text-anchor="end">a base model never learned the stop:</text>
+<text x="420" y="512" class="s" font-size="13" text-anchor="end">it writes your next message too</text>
+<rect x="20" y="574" width="11" height="11" rx="2" style="fill:var(--ink)" stroke="none"/>
+<text x="37" y="584" class="s" font-size="13" text-anchor="start">you typed</text>
+<rect x="114.4" y="574" width="11" height="11" rx="2" style="fill:var(--muted)" stroke="none"/>
+<text x="131.4" y="584" class="s" font-size="13" text-anchor="start">the app added, out of sight</text>
+<rect x="327.6" y="574" width="11" height="11" rx="2" style="fill:var(--warm)" stroke="none"/>
+<text x="344.6" y="584" class="s" font-size="13" text-anchor="start">the model wrote</text>
+</svg>

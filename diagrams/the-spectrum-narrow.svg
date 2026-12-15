@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 1140" width="380" height="1140" role="img" aria-label="The spectrum: closed tasks to open tasks">
+<title>The spectrum: closed tasks to open tasks</title>
+<style>
+  :root { --ink:#1c1b19; --muted:#6b675f; --rule:#e4e0d8; --paper:#fcfcfb; --water:#2a78d6; --warm:#d9602a; --tint:#eef1f6; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8e5df; --muted:#9a968e; --rule:#2b2b33; --paper:#161615; --water:#4a90e2; --warm:#e8743f; --tint:#1d2733; } }
+  .t { font-family: 'Newsreader Variable', Georgia, 'Times New Roman', serif; fill: var(--ink); }
+  .s { font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif; fill: var(--muted); }
+  .ink { stroke: var(--ink); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .muted { stroke: var(--muted); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .rule { stroke: var(--rule); fill: none; stroke-width: 1; }
+  .water { stroke: var(--water); fill: none; stroke-width: 2.2; stroke-linecap: round; }
+  .warm { stroke: var(--warm); fill: none; stroke-width: 1.6; stroke-linecap: round; }
+  .dash { stroke-dasharray: 4 5; }
+  .fill-tint { fill: var(--tint); }
+  .fill-rule { fill: var(--rule); }
+  .fill-paper { fill: var(--paper); }
+</style>
+<defs>
+  <linearGradient id="spectrum-n-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--water)"/><stop offset="1" style="stop-color:var(--warm)"/></linearGradient>
+  <filter id="spectrum-n-grain" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="noise"/>
+    <feColorMatrix in="noise" type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 0 1" result="gray"/>
+    <feComponentTransfer in="gray" result="dust"><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+    <feComposite in="dust" in2="SourceAlpha" operator="in" result="clipped"/>
+    <feBlend in="clipped" in2="SourceGraphic" mode="overlay"/>
+  </filter>
+</defs>
+<rect x="44" y="154" width="26" height="830" rx="3" fill="url(#spectrum-n-grad)" filter="url(#spectrum-n-grain)"/>
+<text x="44" y="26" class="t" font-size="16" text-anchor="start" font-weight="600">closed</text>
+<text x="44" y="47" class="s" style="fill:var(--ink)" font-size="13" text-anchor="start" font-weight="600">machine evaluated</text>
+<text x="44" y="64" class="s" font-size="13" text-anchor="start">the rules are given</text>
+<text x="44" y="81" class="s" font-size="13" text-anchor="start">one right answer</text>
+<text x="44" y="98" class="s" font-size="13" text-anchor="start">the work is solving</text>
+<text x="44" y="115" class="s" font-size="13" text-anchor="start">quality is a score</text>
+<text x="44" y="132" class="s" font-size="13" text-anchor="start">machines may surpass us</text>
+<text x="44" y="1018" class="t" font-size="16" text-anchor="start" font-weight="600">open</text>
+<text x="44" y="1039" class="s" style="fill:var(--ink)" font-size="13" text-anchor="start" font-weight="600">human evaluated</text>
+<text x="44" y="1056" class="s" font-size="13" text-anchor="start">few or flexible rules, or none</text>
+<text x="44" y="1073" class="s" font-size="13" text-anchor="start">no correct answer</text>
+<text x="44" y="1090" class="s" font-size="13" text-anchor="start">the work is originating</text>
+<text x="44" y="1107" class="s" font-size="13" text-anchor="start">quality is a judgment</text>
+<text x="44" y="1124" class="s" font-size="13" text-anchor="start">machines can only approach human ability</text>
+<line x1="65" y1="170.6" x2="77" y2="170.6" class="ink"/>
+<text x="84" y="175.5" class="t" font-size="15" text-anchor="start">arithmetic</text>
+<line x1="65" y1="198.7" x2="77" y2="198.7" class="ink"/>
+<text x="84" y="203.7" class="t" font-size="15" text-anchor="start">opening a door</text>
+<line x1="65" y1="226.9" x2="77" y2="226.9" class="ink"/>
+<text x="84" y="231.8" class="t" font-size="15" text-anchor="start">tic-tac-toe</text>
+<line x1="65" y1="255.0" x2="77" y2="255.0" class="ink"/>
+<text x="84" y="260.0" class="t" font-size="15" text-anchor="start">a sudoku</text>
+<line x1="65" y1="283.1" x2="77" y2="283.1" class="ink"/>
+<text x="84" y="288.1" class="t" font-size="15" text-anchor="start">chess</text>
+<line x1="65" y1="311.2" x2="77" y2="311.2" class="ink"/>
+<text x="84" y="316.2" class="t" font-size="15" text-anchor="start">a formal proof</text>
+<line x1="65" y1="339.3" x2="77" y2="339.3" class="ink"/>
+<text x="84" y="344.3" class="t" font-size="15" text-anchor="start">sequencing a genome</text>
+<line x1="65" y1="367.5" x2="77" y2="367.5" class="ink"/>
+<text x="84" y="372.4" class="t" font-size="15" text-anchor="start">folding a protein</text>
+<line x1="65" y1="395.6" x2="77" y2="395.6" class="ink"/>
+<text x="84" y="400.6" class="t" font-size="15" text-anchor="start">a weather forecast</text>
+<line x1="65" y1="423.8" x2="77" y2="423.8" class="ink"/>
+<text x="84" y="428.7" class="t" font-size="15" text-anchor="start">driving</text>
+<line x1="65" y1="448.6" x2="77" y2="448.6" class="ink"/>
+<text x="84" y="453.6" class="t" font-size="15" text-anchor="start">assembling a Lego set</text>
+<line x1="65" y1="477.7" x2="77" y2="477.7" class="ink"/>
+<text x="84" y="482.6" class="t" font-size="15" text-anchor="start">coding</text>
+<line x1="65" y1="509.2" x2="77" y2="509.2" class="ink"/>
+<text x="84" y="514.2" class="t" font-size="15" text-anchor="start">a diagnosis</text>
+<line x1="65" y1="540.0" x2="77" y2="540.0" class="ink"/>
+<text x="84" y="544.9" class="t" font-size="15" text-anchor="start">knitting or crochet</text>
+<line x1="65" y1="569.0" x2="77" y2="569.0" class="ink"/>
+<text x="84" y="574.0" class="t" font-size="15" text-anchor="start">blacksmithing</text>
+<line x1="65" y1="598.0" x2="77" y2="598.0" class="ink"/>
+<text x="84" y="603.0" class="t" font-size="15" text-anchor="start">history</text>
+<line x1="65" y1="625.4" x2="77" y2="625.4" class="ink"/>
+<text x="84" y="630.4" class="t" font-size="15" text-anchor="start">designing an experiment</text>
+<line x1="65" y1="650.3" x2="77" y2="650.3" class="ink"/>
+<text x="84" y="655.3" class="t" font-size="15" text-anchor="start">a legal brief</text>
+<line x1="65" y1="674.4" x2="77" y2="674.4" class="ink"/>
+<text x="84" y="679.4" class="t" font-size="15" text-anchor="start">a translation</text>
+<line x1="65" y1="692.7" x2="77" y2="692.7" class="ink"/>
+<text x="84" y="697.6" class="t" font-size="15" text-anchor="start">editing a video</text>
+<line x1="65" y1="710.9" x2="77" y2="710.9" class="ink"/>
+<text x="84" y="715.9" class="t" font-size="15" text-anchor="start">designing a Lego set</text>
+<line x1="65" y1="729.2" x2="77" y2="729.2" class="ink"/>
+<text x="84" y="734.1" class="t" font-size="15" text-anchor="start">inventing a game</text>
+<line x1="65" y1="747.4" x2="77" y2="747.4" class="ink"/>
+<text x="84" y="752.4" class="t" font-size="15" text-anchor="start">a haiku</text>
+<line x1="65" y1="765.7" x2="77" y2="765.7" class="ink"/>
+<text x="84" y="770.7" class="t" font-size="15" text-anchor="start">an essay</text>
+<line x1="65" y1="784.0" x2="77" y2="784.0" class="ink"/>
+<text x="84" y="788.9" class="t" font-size="15" text-anchor="start">a stageplay</text>
+<line x1="65" y1="802.2" x2="77" y2="802.2" class="ink"/>
+<text x="84" y="807.2" class="t" font-size="15" text-anchor="start">a novel</text>
+<line x1="65" y1="820.5" x2="77" y2="820.5" class="ink"/>
+<text x="84" y="825.4" class="t" font-size="15" text-anchor="start">drawing</text>
+<line x1="65" y1="838.8" x2="77" y2="838.8" class="ink"/>
+<text x="84" y="843.7" class="t" font-size="15" text-anchor="start">a painting</text>
+<line x1="65" y1="857.0" x2="77" y2="857.0" class="ink"/>
+<text x="84" y="862.0" class="t" font-size="15" text-anchor="start">improvisation</text>
+<line x1="65" y1="875.3" x2="77" y2="875.3" class="ink"/>
+<text x="84" y="880.2" class="t" font-size="15" text-anchor="start">a eulogy</text>
+<line x1="65" y1="893.5" x2="77" y2="893.5" class="ink"/>
+<text x="84" y="898.5" class="t" font-size="15" text-anchor="start">being a good doorman</text>
+<line x1="65" y1="911.8" x2="77" y2="911.8" class="ink"/>
+<text x="84" y="916.7" class="t" font-size="15" text-anchor="start">being a good friend</text>
+<line x1="65" y1="930.1" x2="77" y2="930.1" class="ink"/>
+<text x="84" y="935.0" class="t" font-size="15" text-anchor="start">philosophy</text>
+<line x1="65" y1="949.1" x2="77" y2="949.1" class="ink"/>
+<text x="84" y="954.1" class="t" font-size="15" text-anchor="start">inventing a new form</text>
+<line x1="65" y1="974.0" x2="77" y2="974.0" class="ink"/>
+<text x="84" y="979.0" class="t" font-size="15" text-anchor="start">raising a child</text>
+</svg>
